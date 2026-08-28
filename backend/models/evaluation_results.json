@@ -1,0 +1,77 @@
+{
+  "accuracy": 0.9771,
+  "f1_macro": 0.9765,
+  "classes": [
+    "ACCEPTABLE",
+    "DEFECTIVE",
+    "DEGRADED"
+  ],
+  "confusion_matrix": [
+    [
+      39,
+      1,
+      0
+    ],
+    [
+      1,
+      235,
+      4
+    ],
+    [
+      0,
+      5,
+      195
+    ]
+  ],
+  "classification_report": {
+    "ACCEPTABLE": {
+      "precision": 0.975,
+      "recall": 0.975,
+      "f1-score": 0.975,
+      "support": 40.0
+    },
+    "DEFECTIVE": {
+      "precision": 0.975103734439834,
+      "recall": 0.9791666666666666,
+      "f1-score": 0.9771309771309772,
+      "support": 240.0
+    },
+    "DEGRADED": {
+      "precision": 0.9798994974874372,
+      "recall": 0.975,
+      "f1-score": 0.9774436090225563,
+      "support": 200.0
+    },
+    "accuracy": 0.9770833333333333,
+    "macro avg": {
+      "precision": 0.9766677439757571,
+      "recall": 0.9763888888888889,
+      "f1-score": 0.9765248620511778,
+      "support": 480.0
+    },
+    "weighted avg": {
+      "precision": 0.9770933245063492,
+      "recall": 0.9770833333333333,
+      "f1-score": 0.9770836589915537,
+      "support": 480.0
+    }
+  },
+  "feature_importances": {
+    "sharpness_laplacian": 0.08770947579891718,
+    "sharpness_tenengrad": 0.06857318399139588,
+    "brightness_mean": 0.05673555879725478,
+    "brightness_std": 0.06906839851788756,
+    "underexposed_ratio": 0.08911435254695006,
+    "overexposed_ratio": 0.05454091188301779,
+    "entropy": 0.11453070168025652,
+    "noise_sigma": 0.018106515255086733,
+    "snr_db": 0.05106455892523755,
+    "rms_contrast": 0.069466775263003,
+    "michelson_contrast": 0.12102936449761063,
+    "mean_saturation": 0.03952708841257201,
+    "std_saturation": 0.04639739254386866,
+    "high_freq_ratio": 0.0,
+    "blockiness": 0.04770674573749923,
+    "local_var_std": 0.06642897614944239
+  }
+}
